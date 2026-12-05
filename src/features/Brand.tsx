@@ -7,9 +7,9 @@ import { useTranslations } from "next-intl";
 import { DocPage, Guidelines, Section } from "@/components/docs/DocPage";
 
 const ASSETS = [
-  { id: "logoSlogan", src: asset("/brand/logo-slogan.png"), w: 1467, h: 408, bg: "bg-white" },
-  { id: "logo", src: asset("/brand/logo.png"), w: 1467, h: 283, bg: "bg-[#001d4b]" },
-  { id: "symbol", src: asset("/brand/logo-app.png"), w: 313, h: 244, bg: "bg-white" },
+  { id: "logoSlogan", src: asset("/brand/logo-slogan.png"), w: 1467, h: 408, bg: "bg-[#f4f6f8]" },
+  { id: "logo", src: asset("/brand/logo.png"), w: 1467, h: 283, bg: "bg-[#f4f6f8]" },
+  { id: "symbol", src: asset("/brand/logo-app.png"), w: 313, h: 244, bg: "bg-[#f4f6f8]" },
   { id: "appIcon", src: asset("/brand/icon-green.png"), w: 1000, h: 1000, bg: "bg-[#f4f6f8]" },
 ] as const;
 
