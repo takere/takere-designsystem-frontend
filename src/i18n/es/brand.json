@@ -20,6 +20,11 @@
     "withLogo": "Fondo con logotipo",
     "background": "Fondo sin logotipo"
   },
+  "animation": {
+    "title": "Animación",
+    "description": "Animación oficial de formación del logotipo (1280×720, 16:9) para aperturas de video, presentaciones y redes sociales. Usa el MP4 siempre que sea posible; el GIF es más pesado y sirve donde no se admite video.",
+    "name": "Formación del logotipo"
+  },
   "clearspace": {
     "title": "Área de protección",
     "description": "Mantén alrededor del logotipo un espacio libre igual a la altura del corazón (x)."

@@ -20,6 +20,11 @@
     "withLogo": "Papel de parede com logotipo",
     "background": "Fundo sem logotipo"
   },
+  "animation": {
+    "title": "Animação",
+    "description": "Animação oficial de formação do logotipo (1280×720, 16:9) para abertura de vídeos, apresentações e redes sociais. Use o MP4 sempre que possível; o GIF é mais pesado e serve para onde vídeo não é suportado.",
+    "name": "Formação do logotipo"
+  },
   "clearspace": {
     "title": "Área de proteção",
     "description": "Mantenha ao redor do logotipo um espaço livre igual à altura do coração (x)."

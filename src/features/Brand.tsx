@@ -18,6 +18,14 @@ const WALLPAPERS = [
   { id: "background", src: asset("/brand/wallpaper-background.jpg") },
 ] as const;
 
+const ANIMATION = {
+  video: asset("/brand/logo-animation.mp4"),
+  files: [
+    { format: "MP4", src: asset("/brand/logo-animation.mp4") },
+    { format: "GIF", src: asset("/brand/logo-animation.gif") },
+  ],
+} as const;
+
 export function Brand() {
   const t = useTranslations("brand");
   const tc = useTranslations("common");
@@ -65,6 +73,31 @@ export function Brand() {
             </figure>
           ))}
         </div>
+      </Section>
+
+      <Section id="animation" title={t("animation.title")} description={t("animation.description")}>
+        <figure className="overflow-hidden rounded-card border border-takere-border bg-takere-surface shadow-card">
+          <video
+            src={ANIMATION.video}
+            aria-label={t("animation.name")}
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="metadata"
+            className="aspect-video h-auto w-full bg-black object-cover"
+          />
+          <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-takere-border px-4 py-3">
+            <span className="text-[14px] font-semibold text-takere-heading">{t("animation.name")}</span>
+            <div className="flex items-center gap-1">
+              {ANIMATION.files.map((f) => (
+                <a key={f.format} href={f.src} download className="inline-flex items-center gap-1.5 rounded-control px-2 py-1 text-[13px] font-semibold text-takere-primary-strong hover:bg-takere-primary-soft">
+                  <DownloadSimpleIcon size={16} weight="bold" /> {f.format}
+                </a>
+              ))}
+            </div>
+          </figcaption>
+        </figure>
       </Section>
 
       <Section id="clearspace" title={t("clearspace.title")} description={t("clearspace.description")}>

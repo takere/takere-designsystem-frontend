@@ -59,7 +59,7 @@ The site is a **trilingual documentation website** that:
 ```
 takere-designsystem-frontend/
 ├── public/
-│   └── brand/                   # Logos, symbol and wallpapers
+│   └── brand/                   # Logos, symbol, wallpapers and logo animation
 └── src/
     ├── app/
     │   ├── [locale]/            # Single route tree for all languages (pt, en, es)

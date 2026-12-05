@@ -20,6 +20,11 @@
     "withLogo": "Wallpaper with logo",
     "background": "Background without logo"
   },
+  "animation": {
+    "title": "Animation",
+    "description": "Official logo build animation (1280×720, 16:9) for video intros, presentations and social media. Prefer the MP4 whenever possible; the GIF is heavier and meant for places where video isn't supported.",
+    "name": "Logo build"
+  },
   "clearspace": {
     "title": "Clear space",
     "description": "Keep free space around the logo equal to the height of the heart (x)."
